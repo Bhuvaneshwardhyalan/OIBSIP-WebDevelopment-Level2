@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Authentication</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Welcome Back 👋</h1>
+
+    <p class="subtitle">
+        Sign in to continue
+    </p>
+
+    <form id="loginForm">
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter Email">
+
+        <div class="password-box">
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Password">
+
+            <button
+                type="button"
+                id="togglePassword">
+                👁️
+            </button>
+
+        </div>
+
+        <div class="remember">
+
+            <label>
+
+                <input type="checkbox" id="remember">
+
+                Remember Me
+
+            </label>
+
+        </div>
+
+        <button
+            type="submit"
+            id="loginBtn">
+
+            Login
+
+        </button>
+
+        <p id="message"></p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

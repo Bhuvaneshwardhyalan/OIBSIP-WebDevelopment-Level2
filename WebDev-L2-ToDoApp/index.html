@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📝 My To-Do List</h1>
+
+    <!-- Add Task -->
+    <div class="input-section">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a task...">
+
+        <button id="addBtn">
+            Add
+        </button>
+
+    </div>
+
+    <!-- Search -->
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Search Tasks">
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+
+        <button id="allBtn">All</button>
+
+        <button id="completedBtn">
+            Completed
+        </button>
+
+        <button id="pendingBtn">
+            Pending
+        </button>
+
+    </div>
+
+    <!-- Counter -->
+    <p id="taskCount">
+        Total Tasks : 0
+    </p>
+
+    <!-- Task List -->
+    <ul id="taskList">
+
+    </ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
